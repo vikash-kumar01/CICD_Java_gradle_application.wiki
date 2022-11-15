@@ -8,7 +8,7 @@ Install ```Email Extension Plugin``` in Jenkins
 
 Once plugin installed in jenkins, click on manage jenkins --> configure system there under E-mail Notification section configure the details as shown in below image 
 
-![mail1](https://user-images.githubusercontent.com/29688323/136433493-426f90e1-16cb-4751-8055-44b17f508224.JPG)
+![image](https://user-images.githubusercontent.com/35370115/201904162-4184bad5-64b5-40e7-8d1f-6e6c37ffc140.png)
 
 this is to just verify mail configuration 
 
