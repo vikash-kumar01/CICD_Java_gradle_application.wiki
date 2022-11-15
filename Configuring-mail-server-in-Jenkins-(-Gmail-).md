@@ -14,7 +14,7 @@ this is to just verify mail configuration
 
 Now under Extended E-mail Notification section configure the details as shown in below images 
 
-![mail2](https://user-images.githubusercontent.com/29688323/136435258-538d0ea2-20f3-4afc-b499-e1e47a70a654.JPG)
+![image](https://user-images.githubusercontent.com/35370115/201904472-c6dc2712-4f06-4e6d-8342-4b3bd8209272.png)
 ![mail3](https://user-images.githubusercontent.com/29688323/136435248-1000cddc-f7dc-4a11-b9c6-c1d90b5de85a.JPG)
 ![mail4](https://user-images.githubusercontent.com/29688323/136435260-fdef923a-3c42-4269-9d2c-143d84471dcf.JPG)
 
