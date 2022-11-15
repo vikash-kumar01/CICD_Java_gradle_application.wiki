@@ -14,8 +14,8 @@ this is to just verify mail configuration
 
 Now under Extended E-mail Notification section configure the details as shown in below images 
 
-![image](https://user-images.githubusercontent.com/35370115/201904472-c6dc2712-4f06-4e6d-8342-4b3bd8209272.png)
-![mail3](https://user-images.githubusercontent.com/29688323/136435248-1000cddc-f7dc-4a11-b9c6-c1d90b5de85a.JPG)
+![image](https://user-images.githubusercontent.com/35370115/201904625-6e97bdeb-530d-4322-a23f-bfb00bbcb73f.png)
+![image](https://user-images.githubusercontent.com/35370115/201904796-4ee6f249-2358-4c30-b7aa-cce9291a3433.png)
 ![mail4](https://user-images.githubusercontent.com/29688323/136435260-fdef923a-3c42-4269-9d2c-143d84471dcf.JPG)
 
 By using below code i can send customized mail 
@@ -23,7 +23,7 @@ By using below code i can send customized mail
 ```
 post {
 		always {
-			mail bcc: '', body: "<br>Project: ${env.JOB_NAME} <br>Build Number: ${env.BUILD_NUMBER} <br> URL de build: ${env.BUILD_URL}", cc: '', charset: 'UTF-8', from: '', mimeType: 'text/html', replyTo: '', subject: "${currentBuild.result} CI: Project name -> ${env.JOB_NAME}", to: "deekshith.snsep@gmail.com";  
+			mail bcc: '', body: "<br>Project: ${env.JOB_NAME} <br>Build Number: ${env.BUILD_NUMBER} <br> URL de build: ${env.BUILD_URL}", cc: '', charset: 'UTF-8', from: '', mimeType: 'text/html', replyTo: '', subject: "${currentBuild.result} CI: Project name -> ${env.JOB_NAME}", to: "vikash.mrdevops@gmail.com";  
 		}
 	}
 ```
